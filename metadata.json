@@ -1,0 +1,7 @@
+{
+  "name": "MosaicRx_ng",
+  "description": "Sophisticated geriatric pharmaceutical intelligence platform featuring dual-persona clinical reasoning and Live Voice Strategist.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
